@@ -19,6 +19,6 @@ My path so far: wet-lab molecular biology → computational neuroscience & machi
 More on each project: **[laura-winkler.com](https://www.laura-winkler.com)**
 
 **Tools I work with:**
-React · TypeScript · Tailwind · MUI · Recharts · Python · TensorFlow/Keras · OpenAI API · Pandas · R · Docker · Git · Linux · Copilot · Claude Code
+React · TypeScript · Tailwind · MUI · Recharts · Python · TensorFlow/Keras · REST API· OpenAI API · Pandas · R · Docker · Git · Linux · Copilot · Claude Code
 
 📫 [hello@laura-winkler.com](mailto:hello@laura-winkler.com) · [LinkedIn](https://www.linkedin.com/in/laura-winkler-dev)
