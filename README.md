@@ -3,7 +3,7 @@
 Software engineer in Vienna, working at the intersection of **AI and product**.
 I like building prototypes, shaping look and feel, and turning complex technical systems into products people actually use.
 
-My path so far: wet-lab molecular biology → computational neuroscience & machine learning → 2+ years building the frontend of an AI-powered fall detection system used in 200+ care facilities.
+My path so far: wet-lab molecular biology → computational neuroscience & machine learning → 3 years building the frontend of an AI-powered fall detection system used in 200+ care facilities.
 
 🌱 Open to new roles from early 2027 · Vienna · hybrid
 
